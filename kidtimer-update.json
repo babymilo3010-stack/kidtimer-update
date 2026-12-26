@@ -1,5 +1,7 @@
 {
-  "version": "1.0.0",
-  "url": "",
-  "note": "Phien ban dau tien"
+    "version":  "1.2.0",
+    "url":  "https://raw.githubusercontent.com/babymilo3010-stack/kidtimer-update/main/KidTimer-1.2.0.zip",
+    "note":  "KidTimer t\u1ef1 c\u1eadp nh\u1eadt khi c\u00f3 b\u1ea3n m\u1edbi, kh\u00f4ng c\u1ea7n b\u1ea5m. M\u00e3 gi\u1edd ch\u01a1i \u0111\u1ed5i t\u1eeb Qu\u1ea7n \u0110\u1ea3o Tri Th\u1ee9c d\u00f9ng \u0111\u01b0\u1ee3c \u1edf m\u1ecdi m\u00e1y.",
+    "sha256":  "4BD3716E47A18A01363E6EE9DD79D3A16F3F5436613C2AFC3F11975A722787FA",
+    "sig":  "4HUPryu00QS8rPHck/Ycmstt1VJicFInIMty8qoLadzMXubdasZXF6GFLk3R38cmdDq2Dz8NMSa8dvkzDsvGDxydj3h5+jDI7gToQdnVdqVx8qna8z0jHlu7TCnNHRtTzmFSLjWqKN70uxS3tU7J5SCoBIVfek7cAtRDUIUDS33kBOyiK9iQcdLpEp+1BLIvVMkvHqwUN9tYpJHFAJP+IhmO7wQu9P5FcrFZ0dTL4g0sHD+KJeR7DTuG0XNENCO+mOKeGIob64SBUmyjxf/eK+X1h7fG6jB9NgBqQ2PuvdsAZTCr+hJOnbLhuvQDUqjZRJ70zMlV1jRqqGBk284Db4g2RQKtbEjg3lbrqoLbSFMa3XhocF3mFot+oQz3Jq5PgCDQm5nyhakbzOuMePQbAzuvlOjZ3sCBx63g+c1SOp0k38l7BeuHcXF/VlTO/Q3lZWbrmaE5p8tVSndkosO9XkKv+EtCizOA0WKjtEEW0HolifQVkNIdCtfP6sZ+6p5z"
 }
